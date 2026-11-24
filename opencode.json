@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "brandpilot": {
+      "type": "remote",
+      "url": "https://brandpilot.ibos.io/mcp",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer {env:BRANDPILOT_API_KEY}"
+      }
+    }
+  }
+}
